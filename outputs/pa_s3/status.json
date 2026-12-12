@@ -1,0 +1,50 @@
+{
+  "raw_available": true,
+  "churn_model_evaluated": true,
+  "forecast_winner_on_test": "Baseline",
+  "forecast_window": 3,
+  "seed": 42,
+  "forecast_test": {
+    "Последний месяц": {
+      "MAE": 769.6666666666666,
+      "RMSE": 968.9927760308639,
+      "WAPE": 0.2206402293358815
+    },
+    "MA(3)": {
+      "MAE": 875.9999999999997,
+      "RMSE": 1055.43177051964,
+      "WAPE": 0.2511227902532249
+    }
+  },
+  "threshold": 0.9630289747519571,
+  "churn_test": {
+    "Dummy (most frequent)": {
+      "ROC-AUC": 0.5,
+      "AP": 0.9082591493570722,
+      "Precision": 0.9082591493570722,
+      "Recall": 1.0,
+      "Brier": 0.08332970976495158,
+      "Охват": 1.0,
+      "TN": 0,
+      "FP": 371,
+      "FN": 0,
+      "TP": 3673
+    },
+    "LogReg": {
+      "ROC-AUC": 0.7725931122645545,
+      "AP": 0.9624133215454156,
+      "Precision": 0.973753280839895,
+      "Recall": 0.10100735093928669,
+      "Brier": 0.06891037995677568,
+      "Охват": 0.09421364985163205,
+      "TN": 361,
+      "FP": 10,
+      "FN": 3302,
+      "TP": 371
+    }
+  },
+  "test_churn_rate": 0.9082591493570722,
+  "test_n": 4044,
+  "campaign_lift": 1.072109520205972,
+  "recommend_pilot": true
+}
