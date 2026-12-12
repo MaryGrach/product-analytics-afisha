@@ -1,0 +1,28 @@
+{
+  "users": 228169,
+  "visits": 359400,
+  "paid_orders": 50363,
+  "revenue": 252053.78,
+  "spend": 329131.62,
+  "mean_DAU": 905.5041095890411,
+  "C30": 0.1372341173987477,
+  "weighted_M1": 0.06489083871937472,
+  "LTV90_revenue_paid_sources": 0.8692767092564905,
+  "CAC_user_paid_sources": 1.4396872592995331,
+  "LTV90_revenue_to_CAC": 0.603795514367078,
+  "scenario_m50_LTV90_to_CAC": 0.301897757183539,
+  "churn30": 0.9110177105566488,
+  "best_revenue_ratio_source": 1,
+  "forecast_MAE_improvement_vs_weekly": 0.40231709622546663,
+  "mature_cohorts": [
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02"
+  ]
+}
